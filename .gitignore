@@ -1,0 +1,3 @@
+venv/
+*.py
+.ipynb_checkpoints/
